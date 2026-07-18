@@ -1,12 +1,3 @@
-<!--!
-\file README_KO.md
-\brief Dreamine.MVVM.Attributes - Dreamine MVVM 코드 생성을 위한 Attribute 정의 모음
-\details 이 문서는 패키지 목적, 설치 방법, 아키텍처 역할, 사용 예제, Attribute 참조를 설명합니다.
-\author Dreamine
-\date 2026-04-20
-\version 1.0.6
--->
-
 # Dreamine.MVVM.Attributes
 
 **Dreamine.MVVM.Attributes**는 Dreamine MVVM 생태계에서 사용하는 경량 Attribute 라이브러리입니다.

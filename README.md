@@ -1,12 +1,3 @@
-<!--!
-\file README.md
-\brief Dreamine.MVVM.Attributes - Attribute definitions used by Dreamine MVVM code generation.
-\details This document explains package purpose, installation, architecture intent, usage examples, and attribute reference.
-\author Dreamine
-\date 2026-04-20
-\version 1.0.6
--->
-
 # Dreamine.MVVM.Attributes
 
 **Dreamine.MVVM.Attributes** is a lightweight attribute library used by the Dreamine MVVM ecosystem.
