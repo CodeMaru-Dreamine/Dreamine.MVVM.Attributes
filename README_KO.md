@@ -9,6 +9,20 @@
 
 # Dreamine.MVVM.Attributes
 
+[![CI](https://github.com/CodeMaru-Dreamine/Dreamine.MVVM.Attributes/actions/workflows/ci.yml/badge.svg)](https://github.com/CodeMaru-Dreamine/Dreamine.MVVM.Attributes/actions/workflows/ci.yml)
+[![품질 게이트](https://sonarcloud.io/api/project_badges/measure?project=CodeMaru-Dreamine_Dreamine.MVVM.Attributes&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=CodeMaru-Dreamine_Dreamine.MVVM.Attributes)
+[![보안](https://sonarcloud.io/api/project_badges/measure?project=CodeMaru-Dreamine_Dreamine.MVVM.Attributes&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=CodeMaru-Dreamine_Dreamine.MVVM.Attributes)
+[![커버리지](https://sonarcloud.io/api/project_badges/measure?project=CodeMaru-Dreamine_Dreamine.MVVM.Attributes&metric=coverage)](https://sonarcloud.io/summary/new_code?id=CodeMaru-Dreamine_Dreamine.MVVM.Attributes)
+[![라이선스](https://img.shields.io/github/license/CodeMaru-Dreamine/Dreamine.MVVM.Attributes)](LICENSE)
+[![.NET](https://img.shields.io/badge/.NET-netstandard%202.0-512BD4)](https://dotnet.microsoft.com/)
+[![Visual Studio](https://img.shields.io/badge/Visual%20Studio-2022%20%7C%202026-5C2D91)](https://visualstudio.microsoft.com/)
+[![NuGet](https://img.shields.io/nuget/v/Dreamine.MVVM.Attributes)](https://www.nuget.org/packages/Dreamine.MVVM.Attributes)
+[![다운로드](https://img.shields.io/nuget/dt/Dreamine.MVVM.Attributes)](https://www.nuget.org/packages/Dreamine.MVVM.Attributes)
+[![문서](https://img.shields.io/badge/문서-dreamine.kr-2496ED)](https://dreamine.kr)
+[![가이드](https://img.shields.io/badge/가이드-dreamine.kr-2496ED)](https://dreamine.kr)
+[![플레이그라운드](https://img.shields.io/badge/플레이그라운드-dreamine.kr-7B2CBF)](https://dreamine.kr)
+[![도서](https://img.shields.io/badge/도서-Practical%20MVVM%20Architecture-111111)](https://dreamine.kr)
+
 **Dreamine.MVVM.Attributes**는 Dreamine MVVM 생태계에서 사용하는 경량 Attribute 라이브러리입니다.
 
 이 패키지는 자체적으로 MVVM 동작을 구현하지 않습니다.  

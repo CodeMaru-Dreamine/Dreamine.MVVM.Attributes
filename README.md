@@ -9,6 +9,20 @@
 
 # Dreamine.MVVM.Attributes
 
+[![CI](https://github.com/CodeMaru-Dreamine/Dreamine.MVVM.Attributes/actions/workflows/ci.yml/badge.svg)](https://github.com/CodeMaru-Dreamine/Dreamine.MVVM.Attributes/actions/workflows/ci.yml)
+[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=CodeMaru-Dreamine_Dreamine.MVVM.Attributes&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=CodeMaru-Dreamine_Dreamine.MVVM.Attributes)
+[![Security](https://sonarcloud.io/api/project_badges/measure?project=CodeMaru-Dreamine_Dreamine.MVVM.Attributes&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=CodeMaru-Dreamine_Dreamine.MVVM.Attributes)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=CodeMaru-Dreamine_Dreamine.MVVM.Attributes&metric=coverage)](https://sonarcloud.io/summary/new_code?id=CodeMaru-Dreamine_Dreamine.MVVM.Attributes)
+[![License](https://img.shields.io/github/license/CodeMaru-Dreamine/Dreamine.MVVM.Attributes)](LICENSE)
+[![.NET](https://img.shields.io/badge/.NET-netstandard%202.0-512BD4)](https://dotnet.microsoft.com/)
+[![Visual Studio](https://img.shields.io/badge/Visual%20Studio-2022%20%7C%202026-5C2D91)](https://visualstudio.microsoft.com/)
+[![NuGet](https://img.shields.io/nuget/v/Dreamine.MVVM.Attributes)](https://www.nuget.org/packages/Dreamine.MVVM.Attributes)
+[![Downloads](https://img.shields.io/nuget/dt/Dreamine.MVVM.Attributes)](https://www.nuget.org/packages/Dreamine.MVVM.Attributes)
+[![Docs](https://img.shields.io/badge/Docs-dreamine.kr-2496ED)](https://dreamine.kr)
+[![Guide](https://img.shields.io/badge/Guide-dreamine.kr-2496ED)](https://dreamine.kr)
+[![Playground](https://img.shields.io/badge/Playground-dreamine.kr-7B2CBF)](https://dreamine.kr)
+[![Book](https://img.shields.io/badge/Book-Practical%20MVVM%20Architecture-111111)](https://dreamine.kr)
+
 **Dreamine.MVVM.Attributes** is a lightweight attribute library used by the Dreamine MVVM ecosystem.
 
 This package does **not** implement MVVM behavior by itself.  
